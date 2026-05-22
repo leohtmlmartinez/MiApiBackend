@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "jPpGLHLXdoE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Educacion\\OneDrive\\Escritorio\\miapi\\src\\MiApp.Application\\MiApp.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Educacion\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
